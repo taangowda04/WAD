@@ -1,0 +1,90 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover the VOGUEVERSE collection for men and women.">
+  <title>Shop | VOGUEVERSE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="announcement">Free shipping on orders above ₹2,000</div>
+  <header class="site-header">
+    <div class="nav-bar container">
+      <button type="button" class="menu-toggle icon-button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="wordmark" href="index.html">VOGUEVERSE</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <a class="cart-link icon-button" href="cart.html" aria-label="Cart, 0 items" data-cart-link>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="cart-badge" data-cart-count aria-hidden="true">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-heading">
+      <div class="container">
+        <h1>Shop the collection</h1>
+        <p>Explore everyday essentials and standout pieces.</p>
+      </div>
+    </section>
+    <section class="container shop-content" aria-label="Products">
+      <div class="shop-toolbar">
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button type="button" data-category="all" aria-pressed="true">All</button>
+          <button type="button" data-category="men" aria-pressed="false">Men</button>
+          <button type="button" data-category="women" aria-pressed="false">Women</button>
+          <button type="button" data-category="accessories" aria-pressed="false" hidden>Accessories</button>
+          <button type="button" data-category="new" aria-pressed="false" hidden>New arrivals</button>
+        </div>
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg>
+          <label class="visually-hidden" for="product-search">Search products</label>
+          <input type="search" id="product-search" placeholder="Search products" autocomplete="off">
+        </div>
+      </div>
+      <p class="results-count" id="product-count" role="status"></p>
+      <div class="product-grid" id="shop-products"></div>
+      <div class="empty-state" id="shop-empty" hidden>
+        <h2>No products found</h2>
+        <p>Try a different search or category.</p>
+        <button class="button button-outline" type="button" id="reset-filters">Clear filters</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <a class="wordmark" href="index.html">VOGUEVERSE</a>
+          <p>Modern wardrobe essentials for everyday life.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h2>Quick links</h2>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+        <div>
+          <h2>Find inspiration</h2>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21 11 9m-2 6a4 4 0 0 0 7 0c3-4 1-9-3-10-5-1-9 3-8 7 .3 1 1 2 2 2"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> VOGUEVERSE</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-atomic="true"></div>
+</body>
+</html>

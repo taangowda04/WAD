@@ -1,0 +1,112 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop modern fashion and accessories at VOGUEVERSE.">
+  <title>VOGUEVERSE | The New Season Edit</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="announcement">Free shipping on orders above ₹2,000</div>
+  <header class="site-header">
+    <div class="nav-bar container">
+      <button type="button" class="menu-toggle icon-button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="wordmark" href="index.html">VOGUEVERSE</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <a class="cart-link icon-button" href="cart.html" aria-label="Cart, 0 items" data-cart-link>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="cart-badge" data-cart-count aria-hidden="true">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow">The winter edit</p>
+          <h1 id="hero-title">New season.<br><em>New style.</em></h1>
+          <p class="hero-description">Clean lines, soft layers, and pieces you’ll reach for on repeat.</p>
+          <a class="button button-primary" href="shop.html">Shop Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/winter-campaign.jpg" alt="Two models in a leather bomber and tailored wool overcoat" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="container home-section" aria-labelledby="category-title">
+      <div class="section-heading centered">
+        <h2 id="category-title">Shop by category</h2>
+      </div>
+      <div class="category-grid">
+        <a class="category-card men-category" href="shop.html?category=men">
+          <img src="images/wool-overcoat.jpg" alt="" loading="lazy">
+          <span class="category-label"><span>Men</span><span class="category-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></span>
+        </a>
+        <a class="category-card women-category" href="shop.html?category=women">
+          <img src="images/soft-knit.jpg" alt="" loading="lazy">
+          <span class="category-label"><span>Women</span><span class="category-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></span>
+        </a>
+        <a class="category-card accessories-category" href="shop.html?category=accessories">
+          <img src="images/shoulder-bag.jpg" alt="" loading="lazy">
+          <span class="category-label"><span>Accessories</span><span class="category-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="container home-section" aria-labelledby="trending-title">
+      <div class="section-heading section-heading-row">
+        <h2 id="trending-title">Trending products</h2>
+        <a class="text-link" href="shop.html">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="product-grid" id="trending"></div>
+    </section>
+
+    <div class="arrival-section">
+      <section class="container home-section" aria-labelledby="new-title">
+        <div class="section-heading section-heading-row">
+          <h2 id="new-title">New arrivals</h2>
+          <a class="text-link" href="shop.html?tag=new">Shop new <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <div class="product-grid" id="new-arrivals"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <a class="wordmark" href="index.html">VOGUEVERSE</a>
+          <p>Modern wardrobe essentials for everyday life.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h2>Quick links</h2>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+        <div>
+          <h2>Find inspiration</h2>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21 11 9m-2 6a4 4 0 0 0 7 0c3-4 1-9-3-10-5-1-9 3-8 7 .3 1 1 2 2 2"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> VOGUEVERSE</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-atomic="true"></div>
+</body>
+</html>
